@@ -65,6 +65,22 @@ src/blogs/<slug>/
 
 `src/apps/procon34-visualizer-web` には大きなWebAssembly関連ファイルがあります。公開サーバーでは `.js`、`.wasm`、`.data` に長期キャッシュを設定し、Brotliまたはgzip圧縮を有効にしてください。ビジュアライザー本体の約48MBのデータは、利用者が開始操作を行うまで読み込まれません。
 
+## 自動デプロイ
+
+`main`branchへのpushをトリガーに、`.github/workflows/deploy.yml`が自動で以下を実行します。
+
+1. 依存関係のインストール
+2. ビルドとチェック
+3. サーバへの rsync over SSH による反映
+
+### GitHub Secrets
+
+- `VPS_HOST` : サーバのホスト名またはIPアドレス
+- `VPS_USER` : デプロイに使用するSSHユーザー名
+- `VPS_SSH_KEY` : デプロイ専用SSH秘密鍵
+- `VPS_SSH_KNOWN_HOSTS` : VPSのホスト公開鍵（`known_hosts` 形式）
+- `VPS_DEPLOY_PATH` : Nginx 公開ディレクトリの絶対パス
+
 ## ライセンス
 
 [MIT License](LICENSE)
