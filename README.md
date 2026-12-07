@@ -42,7 +42,7 @@ npm run build:check
 - `src/portfolio`: ポートフォリオ
 - `src/apps`: ブラウザ上で動くデモ
 - `src/styles`: CSSのエントリーポイント
-- `scripts`: ビルド補助・生成物検査
+- `scripts`: ビルド補助・生成物検査・記事ひな形生成
 
 ### CSS
 
@@ -60,6 +60,20 @@ src/blogs/<slug>/
 ```
 
 全記事に共通するレイアウトなどは `src/blogs/blogs.json`、サイト全体で共有する値は `src/_data` に置きます。
+
+新しい記事のひな形は、次のコマンドで作成できます。
+
+```shell
+npm run new:post -- <slug>
+```
+
+タイトルや概要、タグ、公開日を指定して作成することもできます（`--help` で詳細を確認できます）。
+
+```shell
+npm run new:post -- my-new-post --title "記事タイトル" --description "記事の概要" --tags "C++,OpenSiv3D"
+```
+
+サムネイル画像を使う場合は、生成された記事ディレクトリに画像ファイル（例：`thumbnail.png`）を配置したうえで、Frontmatter 内の `image` 項目のコメントアウトを外してください。
 
 ## 公開時の注意
 

@@ -9,7 +9,8 @@
     "build:check": "npm run build && npm run check",
     "test": "npm run build:check",
     "start": "eleventy --serve --watch",
-    "dev": "eleventy --serve --incremental"
+    "dev": "eleventy --serve --incremental",
+    "new:post": "node scripts/new-post.mjs"
   },
   "repository": {
     "type": "git",
