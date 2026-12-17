@@ -1,0 +1,41 @@
+name: ブログ記事の執筆予定
+description: ブログ記事のネタや構成メモを記録する
+title: "[post] "
+labels: ["post"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ブログ記事のネタ・執筆予定を記録するためのテンプレート。
+        すべての項目は任意にしているので、決まった範囲だけ記入する。
+
+  - type: input
+    id: post-title
+    attributes:
+      label: 記事タイトル案
+
+  - type: input
+    id: slug
+    attributes:
+      label: スラッグ
+      description: 記事ディレクトリ名。半角英数小文字・ハイフンのみ使用可能
+      placeholder: "例: my-new-post"
+
+  - type: input
+    id: description
+    attributes:
+      label: 記事の概要
+
+  - type: textarea
+    id: outline
+    attributes:
+      label: 構成メモ
+      description: 見出し案、書く内容など
+      placeholder: |
+        - はじめに
+
+  - type: textarea
+    id: references
+    attributes:
+      label: 参考資料・画像メモ
+      description: URLや画像ファイル、サムネイル案など
