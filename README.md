@@ -73,6 +73,14 @@ npm run new:post -- <slug>
 npm run new:post -- my-new-post --title "記事タイトル" --description "記事の概要" --tags "C++,OpenSiv3D"
 ```
 
+記事執筆予定の GitHub Issue からひな形を作成することもできます。  
+Issue 側で未入力の項目は引数で補完できます。
+
+```shell
+npm run new:post -- --issue 10
+npm run new:post -- my-new-post --issue 10 --tags "C++"
+```
+
 サムネイル画像を使う場合は、生成された記事ディレクトリに画像ファイル（例：`thumbnail.png`）を配置したうえで、Frontmatter 内の `image` 項目のコメントアウトを外してください。
 
 ## 公開時の注意
