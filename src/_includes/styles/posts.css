@@ -25,6 +25,7 @@
 
 .post-list-item {
     position: relative;
+    isolation: isolate;
     background-color: var(--dohna-bg-dark);
     border: 2px solid var(--dohna-pink);
     border-radius: var(--border-radius);
@@ -55,8 +56,6 @@
 
 .post-list-item .post-content {
     flex: 1;
-    position: relative;
-    z-index: 1;
 }
 
 .post-list-item h2 a {
@@ -90,8 +89,6 @@
     object-fit: cover;
     border: 2px solid var(--dohna-cyan);
     border-radius: var(--border-radius);
-    position: relative;
-    z-index: 1;
     transition: transform var(--transition-speed) ease-in-out;
 }
 
