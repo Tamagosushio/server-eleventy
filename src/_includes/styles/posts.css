@@ -23,6 +23,22 @@
     margin-inline: auto;
 }
 
+.main-content .post-body > p:has(.full-width-image) {
+    max-width: none;
+}
+
+.main-content .post-body > p:has(.full-width-image) picture {
+    display: block;
+    width: 100%;
+}
+
+.main-content img.full-width-image {
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    height: auto;
+}
+
 .post-list-item {
     position: relative;
     isolation: isolate;
